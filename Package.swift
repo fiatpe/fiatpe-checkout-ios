@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FiatPeCheckout",
-            url: "https://github.com/fiatpe/fiatpe-checkout-ios/releases/download/1.0.0/FiatPeCheckout.xcframework.zip",
-            checksum: "c8807de9716d1cba2a69aa3a8381577433425c3dddc153e6029c99b2c674bbcb"
+            url: "https://github.com/fiatpe/fiatpe-checkout-ios/releases/download/v1.0.1/FiatPeCheckout.xcframework.zip",
+            checksum: "60a1612b7be19a6ea049c9dab76af1e66ccf722e72d692f3982ddf4fca46db2e"
         )
     ]
 )
